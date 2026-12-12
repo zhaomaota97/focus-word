@@ -1,0 +1,2 @@
+// Generated from the reverse-engineered cloze-generated.html DOM contract. Do not edit by hand.
+export const clozeGeneratedMarkup = "<div class=\"native-web-toolbar\" data-webview-evidence=\"runtime-evidence/article-cloze-test-page-webpack.js | runtime-evidence/cloze-webview.html | runtime-evidence/cloze-webchunks/page-1f4cd31f56526e6e.js\"><a href=\"./cloze.html\" aria-label=\"返回\" data-host-control=\"native-toolbar-back\"><img src=\"/apk-resources/res/drawable-xxhdpi/biz_wg_icon_toolbar_back.png\" alt=\"\"></a><strong>短文填词</strong></div><main id=\"generated\"></main>";

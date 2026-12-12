@@ -1,0 +1,2 @@
+// Generated from the reverse-engineered teenager-forget-password.html DOM contract. Do not edit by hand.
+export const teenagerForgetPasswordMarkup = "<a class=\"back\" href=\"./teenager-lock.html?mode=close\" aria-label=\"返回\" data-host-control=\"native-toolbar-back\"><img class=\"native-back-icon\" src=\"/apk-resources/res/drawable-xxhdpi/biz_wg_icon_toolbar_back.png\" alt=\"\"></a>\n  <main class=\"card\" data-layout-evidence=\"res/layout/biz_law_activity_teenager_forget_password.xml\">\n    <p class=\"message\">忘记密码？请在「设置-意见反馈」中提交问题，人工客服会尽快协助处理。</p>\n  </main>";

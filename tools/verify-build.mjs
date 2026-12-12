@@ -1,0 +1,20 @@
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+
+const root = process.cwd();
+const dist = join(root, 'spa-dist');
+const assert = (value, message) => { if (!value) throw new Error(message); };
+assert(existsSync(join(dist, 'index.html')), 'spa-dist/index.html is missing');
+const html = readFileSync(join(dist, 'index.html'), 'utf8');
+assert(!html.includes('/src/main.tsx'), 'development entry leaked into production build');
+assert(html.includes('/spa/'), 'SPA base path is missing from built HTML');
+const assets = join(dist, 'assets');
+assert(existsSync(assets) && statSync(assets).isDirectory(), 'spa-dist/assets is missing');
+const files = readdirSync(assets);
+assert(files.some((name) => name.endsWith('.js')), 'built JavaScript assets are missing');
+assert(files.some((name) => name.endsWith('.css')), 'built CSS assets are missing');
+const sw = readFileSync(join(dist, 'sw.js'), 'utf8');
+assert(/shanbei-spa-v\d+/.test(sw), 'service worker cache version is missing');
+const manifest = JSON.parse(readFileSync(join(dist, 'manifest.webmanifest'), 'utf8'));
+assert(Array.isArray(manifest.icons) && manifest.icons.length > 0, 'PWA manifest icons are missing');
+console.log(JSON.stringify({ ok: true, assets: files.length, serviceWorker: sw.match(/shanbei-spa-v\d+/)?.[0], icons: manifest.icons.length }, null, 2));

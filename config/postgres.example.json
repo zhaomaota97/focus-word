@@ -1,0 +1,13 @@
+{
+  "host": "127.0.0.1",
+  "port": 55432,
+  "database": "shanbei_h5",
+  "user": "shanbei_app",
+  "password": "CHANGE_ME",
+  "sslmode": "disable",
+  "cluster": {
+    "pg_ctl": "C:\\Program Files\\PostgreSQL\\17\\bin\\pg_ctl.exe",
+    "data_dir": "D:\\focus-word-data\\postgres-data",
+    "log": "D:\\focus-word-data\\postgres.log"
+  }
+}

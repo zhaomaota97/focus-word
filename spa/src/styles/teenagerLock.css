@@ -1,0 +1,33 @@
+@font-face{font-family:"Noto Sans APK";src:url("/apk-resources/assets/fonts/NotoSans-Regular.otf") format("opentype");font-weight:400}
+@font-face{font-family:"Noto Sans APK";src:url("/apk-resources/assets/fonts/NotoSans-Bold.otf") format("opentype");font-weight:700}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#fff;color:#333;font-family:"Noto Sans APK","PingFang SC",sans-serif}
+body{display:grid;min-height:100dvh;place-items:center;overflow:hidden}
+button,a{font:inherit;color:inherit}
+button{padding:0;border:0;background:transparent;cursor:pointer}
+.teen-lock{position:relative;display:flex;width:min(100%,430px);height:100dvh;flex-direction:column;background:#fff;overflow:hidden}
+.teen-lock__toolbar{display:grid;flex:0 0 auto;grid-template-columns:44px 1fr 44px;align-items:center;height:calc(48px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 8px 0}
+.teen-lock__toolbar button{display:grid;height:40px;place-items:center;color:#6d7471;font-size:31px;transform:translateY(-2px)}
+.teen-lock__body{display:flex;min-height:0;flex:1;flex-direction:column;align-items:center;padding:0 16px;overflow-y:auto}
+.teen-lock__header{display:flex;flex-direction:column;align-items:center;text-align:center}
+.teen-lock__header[hidden],.teen-lock__footer[hidden],.teen-lock__forget[hidden]{display:none!important}
+.teen-lock__header--password{margin-top:20px;gap:7px}
+.teen-lock__header--password strong{font-size:17px;font-weight:400}
+.teen-lock__header--unlock{margin-top:20px}
+.teen-lock__header--unlock img{width:112px;height:auto}
+.teen-lock__header--unlock strong{margin-top:8px;font-size:17px;font-weight:400}
+.teen-lock__header--unlock span{margin-top:4px;color:#999;font-size:13px}
+.teen-lock__pin{display:flex;justify-content:center;gap:10px;margin-top:18px}
+.teen-lock__pin input{width:32px;height:58px;padding:0 0 4px;border:0;border-bottom:1px solid #d8d8d8;border-radius:0;outline:none;background:transparent;color:#29bea0;font:40px/1 "Noto Sans APK",sans-serif;text-align:center;caret-color:#29bea0}
+.teen-lock__pin input:focus{border-bottom-color:#29bea0}
+.teen-lock__pin input::-webkit-outer-spin-button,.teen-lock__pin input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.teen-lock__footer{width:100%;margin:13px 0 0;font-size:13px;line-height:1.55;text-align:center}
+.teen-lock__footer--set{color:#bebebe}
+.teen-lock__footer--close{color:#333}
+.teen-lock__forget{margin-top:6px;padding:7px;color:#bebebe;text-decoration:none}
+.teen-lock__toast{position:fixed;z-index:80;right:30px;bottom:48px;left:30px;padding:9px 16px;border-radius:999px;background:rgba(0,0,0,.84);color:#fff;font-size:12px;text-align:center;opacity:0;pointer-events:none;transition:opacity .15s}
+.teen-lock__toast.is-visible{opacity:1}
+@media(min-width:600px){body{padding:20px}.teen-lock{height:min(880px,calc(100dvh - 40px));border-radius:30px;box-shadow:0 30px 76px rgba(29,65,55,.2)}}
+/* React SPA legacy-page host. */
+.spa-teenagerLock{width:100%;height:100%;background:#f5f5f5}
+.spa-teenagerLock .spa-native-page-host > :first-child{height:100%;min-height:0}

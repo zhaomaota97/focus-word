@@ -1,0 +1,70 @@
+@font-face{font-family:"Noto Sans APK";src:url("/apk-resources/assets/fonts/NotoSans-Regular.otf") format("opentype");font-weight:400}@font-face{font-family:"Noto Sans APK";src:url("/apk-resources/assets/fonts/NotoSans-Bold.otf") format("opentype");font-weight:700}*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#fff;color:#2c2e2e;font-family:"Noto Sans APK","PingFang SC",sans-serif}body{display:grid;min-height:100dvh;place-items:center;overflow:hidden}button,a{font:inherit;color:inherit}button{padding:0;border:0;background:transparent;cursor:pointer}.lexicon-app{position:relative;display:flex;width:min(100%,430px);height:100dvh;flex-direction:column;background:#fff;overflow:hidden}.lexicon-toolbar{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;height:calc(48px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 8px 0}.lexicon-toolbar h1{margin:0;font-size:15px;font-weight:500;text-align:center}.lexicon-back{display:grid;height:40px;place-items:center;color:#7d8380;font-size:31px;text-decoration:none;transform:translateY(-2px)}.lexicon-setting{display:grid;height:40px;place-items:center}.lexicon-setting img{width:20px;height:20px;object-fit:contain}.lexicon-tabs{height:42px;flex:0 0 42px}.lexicon-tab-track{display:grid;height:42px;grid-template-columns:repeat(4,1fr);padding:0 13px}.lexicon-tab-track button{position:relative;color:#777d7a;font-size:12px}.lexicon-tab-track button.is-active{color:#252827;font-weight:500}.lexicon-tab-track button.is-active::after{position:absolute;right:16px;bottom:2px;left:16px;height:3px;border-radius:2px;background:#19bea1;content:""}.lexicon-panel{display:flex;min-height:0;flex:1}.today-word-list{display:flex;min-height:0;width:100%;flex-direction:column}.lexicon-controller{height:31px;flex:0 0 31px;padding:0 13px}.lexicon-controller>div{display:flex;height:100%;align-items:center;gap:8px}.lexicon-controller>div>span{margin-right:auto;color:#777d7a;font-size:11px}.lexicon-controller button{display:flex;align-items:center;gap:5px;color:#7a817e;font-size:10px}.lexicon-controller img{width:12px;height:12px;object-fit:contain}.lexicon-scroll{min-height:0;flex:1;overflow-y:auto;scrollbar-width:none}.lexicon-scroll::-webkit-scrollbar{display:none}.swipe-scroll{min-height:100%}#wordList{padding:0 13px 150px}.word-tag{margin:11px 0 9px;font-size:10px}.word-tag.new{color:#18bfa3}.word-tag.review{color:#f0a159}.word-tag span{display:inline-block;padding:1px 5px;border:1px solid currentColor;border-radius:2px}.lexicon-word{padding:0 0 10px}.word-line{display:flex;min-height:55px;align-items:flex-start;padding-top:10px}.word-copy{min-width:0;flex:1}.word-main{display:flex;align-items:baseline;gap:14px}.word-main strong{font-size:17px;font-weight:500}.word-main small{color:#4c5250;font-size:10px}.word-audio{width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center}.word-audio img{width:22px;height:22px;object-fit:contain}.sense-line{display:flex;gap:6px;padding:2px 0 0;font-size:10px;line-height:1.55}.sense-line b{min-width:25px;color:#7b817e;font-weight:400}.sense-line span{color:#474d4a}.word-divider,.tag-divider{display:block;height:1px;border-bottom:1px dashed #eceeed}.lexicon-actions{position:absolute;z-index:3;right:0;bottom:0;left:0;display:flex;height:74px;align-items:flex-start;justify-content:center;padding-top:16px;background:linear-gradient(180deg,rgba(255,255,255,0),#fff 28%)}.lexicon-actions button{display:grid;min-width:92px;place-items:center;gap:2px;color:#444a47;font-size:10px}.lexicon-actions button img{width:22px;height:22px;object-fit:contain}.lexicon-actions button em{font-style:normal}.lexicon-actions>i{width:1px;height:32px;margin:0 9px;background:#f4f5f5}.lexicon-actions>i[data-android-id$="view_split3"],.lexicon-actions>i[data-android-id$="view_split4"]{width:0;margin:0;background:transparent}.lexicon-toast{position:fixed;z-index:20;right:30px;bottom:92px;left:30px;padding:9px 16px;border-radius:999px;background:rgba(0,0,0,.84);color:#fff;font-size:12px;text-align:center;opacity:0;pointer-events:none;transition:opacity .15s}.lexicon-toast.is-visible{opacity:1}@media(min-width:600px){body{padding:20px}.lexicon-app{height:min(880px,calc(100dvh - 40px));border-radius:30px;box-shadow:0 30px 76px rgba(29,65,55,.2)}}
+
+.lexicon-controller{position:relative}
+.lexicon-controller [hidden]{display:none!important}
+.lexicon-controller>.today-filter-menu{display:block;height:auto}
+.lexicon-controller>.lexicon-sort-menu{display:block;height:auto}
+#lexiconSortOptions{width:100%}
+.lexicon-sort-menu{position:absolute;z-index:12;top:31px;right:13px;width:190px;padding:8px 0;border:1px solid #eceeed;border-radius:8px;background:#fff;box-shadow:0 10px 28px rgba(0,0,0,.14)}
+.lexicon-sort-menu>div{display:grid}
+.lexicon-sort-menu button{display:flex;width:100%;min-height:40px;align-items:center;gap:8px;padding:8px 12px;color:#333;font-size:13px;text-align:left}
+.lexicon-sort-menu button.is-selected{color:#18bfa3;font-weight:600}
+.lexicon-sort-menu button img{width:10px;height:10px;object-fit:contain}
+.lexicon-sort-menu #lexiconSortOptions button::after{width:10px;height:10px;margin-left:auto;background:url("/apk-resources/res/drawable-xxhdpi/biz_words_lexicon_icon_item_selected.webp") center/contain no-repeat;content:"";opacity:0}
+.lexicon-sort-menu #lexiconSortOptions button.is-selected::after{opacity:1}
+.lexicon-sort-menu #lexiconSortDirection{border-top:1px solid #f0f1f1;margin-top:4px;padding-top:10px}
+
+.lexicon-shelter-menu{position:absolute;z-index:16;top:calc(env(safe-area-inset-top) + 44px);right:8px;width:132px;padding:4px;border-radius:6px;background:#fff;box-shadow:0 10px 28px rgba(0,0,0,.16)}
+.lexicon-shelter-menu[hidden]{display:none!important}
+.lexicon-shelter-menu button{display:flex;width:100%;min-height:32px;align-items:center;gap:6px;padding:4px 8px;color:#333;font-size:14px;text-align:left}
+.lexicon-shelter-menu button + button{border-top:1px solid #f0f1f1}
+.lexicon-shelter-menu button.is-selected{font-weight:600}
+.lexicon-shelter-menu img{width:18px;height:18px;flex:0 0 18px;object-fit:contain}
+.word-main{position:relative}
+.word-shelter{position:absolute;z-index:2;top:1px;right:0;left:0;height:11px;overflow:hidden;pointer-events:none}
+.word-shelter img{display:block;width:100%;height:11px;object-fit:fill}
+.sense-line .sense-content{display:flex;gap:6px;min-width:0}
+.sense-line .sense-content.is-hidden{display:none}
+.sense-line .sense-shelter{display:block;width:100%;height:9px;border-radius:5px;background:rgba(204,204,204,.2)}
+.lexicon-word.is-sheltered{cursor:pointer}
+
+
+.today-filter-menu{position:absolute;z-index:14;top:31px;left:0;width:100%;padding:0 0 8px;border-radius:0 0 16px 16px;background:#fff;box-shadow:0 12px 26px rgba(0,0,0,.12)}
+.today-filter-menu[hidden]{display:none!important}
+#todayFilterOptions{display:grid}
+#todayFilterOptions button{display:flex;width:100%;height:36px;align-items:center;padding:8px 12px;color:#333;font-size:14px;text-align:left}
+#todayFilterOptions button + button{border-top:1px solid #f0f0f0}
+#todayFilterOptions button.is-selected{color:#28bea0}
+#todayFilterOptions button::after{width:20px;height:20px;margin-left:auto;background:url("/apk-resources/res/drawable-xxhdpi/biz_words_lexicon_icon_item_selected.webp") center/contain no-repeat;content:"";opacity:0}
+#todayFilterOptions button.is-selected::after{opacity:1}
+
+#todayFilter{color:#28bea0;font-size:14px}
+#todayFilter[hidden]{display:none!important}
+
+
+#todayFilter,#lexiconFilter{color:#28bea0;font-size:14px}
+#todayFilter[hidden],#lexiconFilter[hidden]{display:none!important}
+.lexicon-controller>.lexicon-filter-menu{display:block;height:auto}
+.lexicon-filter-menu{position:absolute;z-index:15;top:31px;left:0;width:100%;padding:6px 8px 12px;border-radius:0 0 16px 16px;background:#fff;box-shadow:0 12px 26px rgba(0,0,0,.12)}
+.lexicon-filter-menu[hidden]{display:none!important}
+.lexicon-filter-tabs{display:flex;gap:8px;padding:2px 4px 8px}
+.lexicon-filter-tabs button{padding:4px 10px;border-radius:16px;background:#f0f0f0;color:#333;font-size:14px;line-height:22px}
+.lexicon-filter-tabs button.is-active{color:#28bea0}
+.calendar-month+.calendar-month{margin-top:12px}
+.calendar-month-title{display:flex;align-items:center;justify-content:center;height:34px;color:#333;font-size:14px;font-weight:600}
+.calendar-weekdays,.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.calendar-weekdays span{color:#999;font-size:11px;line-height:24px;text-align:center}
+.calendar-day{display:grid;height:34px;place-items:center;border-radius:50%;color:#ccc;font-size:13px}
+.calendar-day.is-enabled{color:#333}
+.calendar-day.is-enabled:hover{background:#e9faf5;color:#28bea0}
+.familiar-filter-view{padding:2px 4px}
+.familiar-option{display:flex;width:100%;height:38px;align-items:center;gap:7px;padding:4px 8px;border-bottom:1px solid #f2f2f2;color:#333;font-size:14px;text-align:left}
+.familiar-option:last-child{border-bottom:0}
+.familiar-option:disabled{color:#ccc}
+.familiar-option::after{width:20px;height:20px;margin-left:auto;background:url("/apk-resources/res/drawable-xxhdpi/biz_words_lexicon_icon_item_selected.webp") center/contain no-repeat;content:"";opacity:0}
+.familiar-option.is-selected::after{opacity:1}
+.familiar-option img{width:20px;height:20px;object-fit:contain}
+
+/* React SPA legacy-page host. */
+.spa-book{width:100%;height:100%;background:#f5f5f5}
+.spa-book .spa-native-page-host > :first-child{height:100%;min-height:0}

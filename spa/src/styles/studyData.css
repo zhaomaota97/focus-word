@@ -1,0 +1,62 @@
+
+/* React SPA legacy-page host. */
+.spa-studyData{width:100%;height:100%;background:#f5f5f5}
+.spa-studyData .spa-native-page-host > :first-child{height:100%;min-height:0}
+
+/* Four native study-data tabs: achievement, memory curve, progress, records. */
+.study-data-tabs{position:fixed;z-index:998;top:calc(44px + env(safe-area-inset-top));left:0;right:0;display:grid;grid-template-columns:repeat(4,1fr);height:36px;background:#fff;border-bottom:1px solid #ececec}
+.study-data-tabs button{position:relative;color:#666;font:14px "Noto Sans APK",sans-serif}
+.study-data-tabs button.is-active{color:#222;font-weight:600}
+.study-data-tabs button.is-active::after{position:absolute;right:24%;bottom:0;left:24%;height:2px;background:#00c389;content:""}
+.study-tab-panel[hidden]{display:none!important}
+#studyCurvePanel,#studyProgressPanel,#studyRecordsPanel{box-sizing:border-box;min-height:100vh;padding:88px 12px 28px;background:#f5f6f7}
+.study-card{margin:0 0 12px;padding:16px;border-radius:12px;background:#fff;color:#333;box-shadow:0 2px 8px rgba(0,0,0,.03)}
+.study-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.study-card-head h2{margin:0;font-size:16px}
+.study-card-head p{margin:5px 0 0;color:#999;font-size:11px}
+.study-card-head button{padding:5px 9px;border-radius:999px;background:#f1f8f6;color:#20a88e;font-size:11px}
+.study-curve-legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;color:#777;font-size:10px}
+.study-curve-legend span{display:inline-flex;align-items:center;gap:4px}
+.study-curve-legend i{width:8px;height:8px;border-radius:50%}
+.study-curve-chart{margin-top:6px;overflow:hidden}
+.study-curve-chart svg{display:block;width:100%;height:auto}
+.study-curve-help{margin-top:8px;padding-top:12px;border-top:1px solid #f0f0f0;color:#666;font-size:12px;line-height:1.6}
+.study-curve-help strong{color:#333}
+.study-progress-book{margin:10px 0 0;color:#555;font-size:13px}
+.study-progress-summary{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:center;margin-top:14px}
+.study-progress-ring{display:flex;min-height:116px;flex-direction:column;align-items:center;justify-content:center;border:8px solid #e6f8f3;border-radius:50%;color:#28bea0;text-align:center}
+.study-progress-ring strong{font-size:22px}
+.study-progress-ring span{margin-top:3px;color:#666;font-size:10px}
+.study-progress-ring small{color:#aaa;font-size:9px}
+.study-progress-meta{display:grid;gap:7px;color:#777;font-size:12px}
+.study-progress-meta strong{color:#333}
+.study-progress-stars{margin-top:16px;border-top:1px solid #f2f2f2;padding-top:10px}
+.study-star-row{display:grid;grid-template-columns:58px 1fr 42px;align-items:center;gap:10px;min-height:28px;color:#666;font-size:12px}
+.study-star-row i{display:block;width:var(--fill);height:6px;border-radius:999px;background:#ffc652}
+.study-star-row b{text-align:right;color:#333;font-weight:500}
+.study-record-block{min-height:44px;margin-top:12px;color:#666;font-size:12px}
+.study-record-line{display:flex;justify-content:space-between;gap:12px;color:#333;font-size:14px}
+.study-record-line span{color:#999;font-size:11px}
+.study-record-block p{margin:8px 0 0;line-height:1.6}
+.study-empty{margin:12px 0;color:#999;font-size:12px;text-align:center}
+.study-action-button{display:block;margin:14px auto 0;padding:9px 20px;border-radius:999px;background:#28bea0;color:#fff;font-size:13px}
+.study-calendar-title{margin-top:12px;color:#666;font-size:12px}
+.study-calendar-week,.study-calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}
+.study-calendar-week{margin-top:10px;color:#aaa;font-size:9px}
+.study-calendar-grid{margin-top:5px}
+.study-calendar-grid span,.study-calendar-grid i{display:grid;aspect-ratio:1;place-items:center;border-radius:50%;font-size:11px}
+.study-calendar-grid span{color:#666}
+.study-calendar-grid span.is-checked{background:#28bea0;color:#fff}
+.study-info-dialog{position:fixed;z-index:1200;inset:0;display:grid;place-items:center;padding:24px;background:rgba(0,0,0,.42)}
+.study-info-dialog[hidden]{display:none!important}
+.study-info-sheet{width:min(100%,320px);padding:20px;border-radius:16px;background:#fff;color:#333;text-align:left;box-shadow:0 18px 50px rgba(0,0,0,.18)}
+.study-info-sheet h2{margin:0 0 12px;font-size:17px;text-align:center}
+.study-info-sheet h3{margin:14px 0 5px;font-size:14px}
+.study-info-sheet p{margin:7px 0;color:#666;font-size:13px;line-height:1.65}
+.study-info-sheet button{display:block;margin:16px auto 0;padding:8px 20px;border-radius:999px;background:#28bea0;color:#fff}
+.native-web-toolbar{position:fixed;z-index:999;top:0;left:0;right:0;display:flex;height:calc(44px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 56px 0;align-items:center;justify-content:center;background:#fff;color:#333;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+.native-web-toolbar a{position:absolute;left:8px;bottom:0;display:grid;width:44px;height:44px;place-items:center;text-decoration:none}
+.native-web-toolbar img{width:20px;height:20px;object-fit:contain}
+.native-web-toolbar strong{font-size:16px;font-weight:500}
+.spa-studyData .native-web-toolbar{position:fixed!important;z-index:999!important;top:0!important;left:0!important;right:0!important;display:flex!important;height:calc(44px + env(safe-area-inset-top))!important;min-height:0!important;padding:env(safe-area-inset-top) 56px 0!important;align-items:center!important;justify-content:center!important;background:#fff!important}
+.study-data-tabs{z-index:1001!important}

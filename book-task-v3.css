@@ -1,0 +1,74 @@
+@font-face{font-family:"Noto Sans APK";src:url("./apk-resources/assets/fonts/NotoSans-Regular.otf") format("opentype");font-weight:400}
+@font-face{font-family:"Noto Sans APK";src:url("./apk-resources/assets/fonts/NotoSans-Bold.otf") format("opentype");font-weight:700}
+@font-face{font-family:"Bebas Neue APK";src:url("./apk-resources/res/font/bebas_neue_bold.otf") format("opentype");font-weight:700}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#dfeee9;color:#333;font-family:"Noto Sans APK","PingFang SC",sans-serif}
+body{display:grid;min-height:100dvh;place-items:center;overflow:hidden}
+button,a,input{font:inherit;color:inherit}
+button{padding:0;border:0;background:transparent;cursor:pointer}
+.plan-v3{position:relative;width:min(100%,430px);height:100dvh;background:#eef7f3 url("./apk-resources/res/drawable-xxhdpi/biz_words_widget_bg_main.webp") center top/cover no-repeat;overflow:hidden}
+.plan-v3__shell{display:flex;width:100%;height:100%;flex-direction:column}
+.plan-v3__toolbar{display:grid;flex:0 0 auto;grid-template-columns:44px 1fr 44px;align-items:center;height:calc(48px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 8px 0}
+.plan-v3__toolbar a{display:grid;height:40px;place-items:center;color:#6d7471;font-size:31px;text-decoration:none;transform:translateY(-2px)}
+.plan-v3__toolbar h1{margin:0;font-size:15px;font-weight:500;text-align:center}
+.plan-v3__scroll{min-height:0;flex:1;overflow-y:auto;padding:8px 8px 118px;scrollbar-width:none}
+.plan-v3__scroll::-webkit-scrollbar{display:none}
+.book-card{position:relative;display:flex;min-height:113px;gap:8px;padding:8px;border-radius:6px;background:rgba(255,255,255,.97)}
+.book-card>img{width:61px;height:87px;flex:0 0 61px;border-radius:4px;object-fit:cover}
+.book-card__body{min-width:0;flex:1;padding-top:4px}
+.book-card__body h2{max-width:210px;margin:0 0 5px;overflow:hidden;font-size:14px;font-weight:500;line-height:1.45;text-overflow:ellipsis;white-space:nowrap}
+.book-card__body p{max-width:220px;margin:0 0 6px;overflow:hidden;color:#8c9390;font-size:9px;line-height:1.5;text-overflow:ellipsis;white-space:nowrap}
+.book-card__meta{display:flex;align-items:center;gap:7px;font-size:9px;color:#3b413f}
+.book-card__ext{display:inline-flex;align-items:center;gap:4px;padding:1px 5px;border-radius:2px;background:rgba(0,195,137,.10);color:#00a978}
+.book-card__ext::after{width:1px;height:9px;background:#00c389;content:""}
+.book-card__ext b{font-weight:400}
+.book-card__preview{position:absolute;right:10px;bottom:10px;display:flex;align-items:center;gap:3px;color:#12aa91;font-size:10px;text-decoration:none}
+.book-card__preview img{width:14px;height:14px;object-fit:contain}
+.book-card__simple-tip{position:absolute;left:8px;top:calc(100% + 4px);z-index:2;padding:3px 6px;border-radius:2px;background:rgba(255,152,0,.10);color:#e58d16;font-size:9px}
+.book-card__simple-tip[hidden]{display:none!important}
+.plan-card-v3{position:relative;margin-top:8px;padding:14px 8px 13px;border-radius:6px;background:rgba(255,255,255,.97)}
+.plan-card-v3__label{display:flex;align-items:center;gap:7px;padding:0 2px}
+.plan-card-v3__label i,.ratio-card__title i{width:6px;height:6px;border-radius:50%;background:url("./apk-resources/res/drawable-xxhdpi/biz_words_book_icon_plan_title_circle.webp") center/contain no-repeat}
+.plan-card-v3__label strong{font-size:13px;font-weight:500}
+.finish-strip{position:relative;display:flex;align-items:center;gap:8px;min-height:44px;margin-top:8px;padding:7px 10px;border-radius:4px;background:rgba(0,195,137,.06);color:#5f6764;font-size:9px}
+.finish-strip b{color:#159c86;font-size:9px;font-weight:500}
+.acceleration-days{margin-left:auto;color:#00a98d;font-size:9px}
+.acceleration-days[hidden],.skip-words[hidden]{display:none!important}
+.skip-words{position:absolute;right:25px;top:46px;color:#999;font-size:9px}
+.task-picker{display:flex;height:69px;margin-top:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.task-picker.is-review{height:133px;align-items:center}
+.task-picker::-webkit-scrollbar{display:none}
+.task-choice{display:grid;min-width:100%;height:58px;flex:0 0 100%;place-items:center;scroll-snap-align:center;border-radius:5px;color:#8c9390;font-size:11px;transition:transform .15s,background .15s}
+.task-choice[aria-checked="true"]{transform:scale(1.03);background:rgba(0,195,137,.06);color:#343a38}
+.task-choice__line{display:flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap}
+.task-choice__line span{color:#777d7a;font-size:12px}
+.task-choice__line b{font-family:"Bebas Neue APK","Noto Sans APK",sans-serif;font-size:19px;font-weight:700;color:#333}
+.task-choice__line em{font-style:normal;color:#777d7a;font-size:12px}
+.task-choice.is-review .task-choice__line b{font-size:23px}
+.ratio-card{margin-top:0;padding:13px 0 0;border-top:1px solid rgba(0,0,0,.025)}
+.ratio-card[hidden]{display:none!important}
+.ratio-card__title{display:flex;align-items:center;gap:7px;padding:0 2px 9px;font-size:13px;font-weight:500}
+.ratio-card__choices{display:flex;align-items:center;justify-content:space-between;padding:7px 12px;border-radius:999px;background:#f5f5f5}
+.ratio-choice{display:grid;width:30px;height:30px;place-items:center;border-radius:50%;background:#fff;color:#333;font-size:11px;font-weight:700}
+.ratio-choice.is-selected{background:#00c389;color:#fff}
+.ratio-card__tip{margin:7px 0 0;color:#666;font-size:9px;line-height:1.5}
+.pg-mode-row{display:flex;flex:0 0 auto;align-items:center;justify-content:center;gap:2px;min-height:33px;padding:2px 12px 0;color:#999;font-size:12px}
+.pg-mode-row[hidden]{display:none!important}
+.pg-mode-row label{display:flex;align-items:center;gap:4px}
+.pg-mode-row input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.pg-mode-row i{width:20px;height:20px;flex:0 0 20px;background:url("./apk-resources/res/drawable-xxhdpi/biz_wg_icon_radio_not_selected.png") center/contain no-repeat}
+.pg-mode-row input:checked+i{background-image:url("./apk-resources/res/drawable-xxhdpi/biz_words_book_icon_plan_pg_mode_selected.webp")}
+.pg-mode-row button{display:grid;width:20px;height:20px;place-items:center}
+.pg-mode-row button img{width:16px;height:16px;object-fit:contain}
+.plan-v3__submit{position:absolute;right:13px;bottom:calc(12px + env(safe-area-inset-bottom));left:13px;height:44px;border-radius:22px;background:#28bea0;color:#fff;font-size:16px;font-weight:700;box-shadow:0 2px 10px rgba(40,190,160,.18)}
+.plan-v3__submit:disabled{opacity:.45;cursor:default}
+.plan-v3__toast{position:fixed;z-index:70;right:30px;bottom:82px;left:30px;padding:9px 16px;border-radius:999px;background:rgba(0,0,0,.84);color:#fff;font-size:12px;text-align:center;opacity:0;pointer-events:none;transition:opacity .15s}
+.plan-v3__toast.is-visible{opacity:1}
+.pg-mode-dialog{position:fixed;z-index:60;inset:0;display:grid;place-items:center;padding:24px}
+.pg-mode-dialog[hidden]{display:none!important}
+.pg-mode-dialog__mask{position:absolute;inset:0;background:rgba(0,0,0,.56)}
+.pg-mode-dialog__card{position:relative;z-index:1;width:min(340px,calc(100vw - 36px));max-height:calc(100dvh - 48px);overflow:auto;border-radius:18px;background:#fff}
+.pg-mode-dialog__card>img{display:block;width:100%;height:auto}
+.pg-mode-dialog__card>button{position:absolute;right:50%;bottom:14px;width:24px;height:24px;transform:translateX(50%)}
+.pg-mode-dialog__card>button img{width:24px;height:24px;object-fit:contain}
+@media(min-width:600px){body{padding:20px}.plan-v3{height:min(880px,calc(100dvh - 40px));border-radius:30px;box-shadow:0 30px 76px rgba(29,65,55,.2)}}

@@ -1,0 +1,39 @@
+@font-face{font-family:"Noto Sans APK";src:url("./apk-resources/assets/fonts/NotoSans-Regular.otf") format("opentype");font-weight:400}@font-face{font-family:"Noto Sans APK";src:url("./apk-resources/assets/fonts/NotoSans-Bold.otf") format("opentype");font-weight:700}*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#f2f3f3;color:#292b2b;font-family:"Noto Sans APK","PingFang SC",sans-serif}button{padding:0;border:0;background:transparent;color:inherit;font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}img{display:block}body{display:grid;min-height:100dvh;place-items:center;overflow:hidden}.message-app{position:relative;display:flex;width:min(100%,430px);height:100dvh;flex-direction:column;background:#f2f3f3;overflow:hidden}.message-app header{position:relative;z-index:8;display:grid;grid-template-columns:44px 1fr 44px;align-items:center;flex:0 0 calc(52px + env(safe-area-inset-top));height:calc(52px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 10px 0;background:#fff;border-bottom:.5px solid #e9ebea}.message-app header button{display:grid;width:40px;height:40px;place-items:center;color:#303232;font-size:28px;font-weight:300}.message-app h1{margin:0;overflow:hidden;font-size:15px;font-weight:500;text-align:center;text-overflow:ellipsis;white-space:nowrap}.message-app #messageMore{font-size:17px;font-weight:700;letter-spacing:1px}.message-view{flex:1;min-height:0}.message-list{height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}.message-list::-webkit-scrollbar{display:none}.message-list--items{padding:0 0 22px}.message-category{display:flex;width:100%;min-height:54px;align-items:center;gap:11px;padding:9px 14px 9px 22px;background:#fff;border-bottom:.5px solid #e8eae9;text-align:left}.category-icon{display:grid;width:28px;height:28px;flex:0 0 28px;place-items:center}.category-icon img{width:25px;height:25px;object-fit:contain}.category-copy{display:flex;min-width:0;flex:1;flex-direction:column;gap:4px}.category-copy strong{overflow:hidden;color:#2c2e2e;font-size:15px;font-weight:500;text-overflow:ellipsis;white-space:nowrap}.category-copy small{overflow:hidden;color:#969b99;font-size:11px;text-overflow:ellipsis;white-space:nowrap}.category-side{display:flex;min-width:54px;align-items:flex-end;flex-direction:column;gap:5px}.category-side time{color:#9ca19f;font-size:10px}.category-side b{min-width:17px;height:17px;padding:0 5px;border-radius:9px;background:#ff6258;color:#fff;font-size:9px;font-weight:400;line-height:17px;text-align:center}.day-label{padding:17px 0 9px;color:#9da2a0;font-size:10px;text-align:center}.message-card{position:relative;margin:0 0 18px;background:#fff}.message-card__image{width:100%;height:auto;max-height:230px;object-fit:cover;object-position:center;background:#f4f5f4}.message-card__copy{padding:13px 35px 14px 14px}.message-card__copy h2{margin:0;color:#00a77a;font-size:13px;font-weight:600;line-height:1.45}.message-card__copy p{margin:5px 0 0;display:-webkit-box;overflow:hidden;color:#777d7a;font-size:11px;line-height:1.55;white-space:pre-line;-webkit-box-orient:vertical;-webkit-line-clamp:3}.message-card__arrow{position:absolute;right:13px;bottom:21px;color:#00a77a;font-size:24px;font-weight:300}.load-more{display:block;width:calc(100% - 32px);height:38px;margin:4px 16px 18px;border-radius:19px;background:#fff;color:#6c7471;font-size:12px}.message-detail{padding:15px;overflow-y:auto;background:#f2f3f3}.detail-card{padding:18px;border-radius:12px;background:#fff}.detail-card time{color:#9ca19f;font-size:10px}.detail-card h2{margin:8px 0 14px;color:#202222;font-size:19px;line-height:1.4}.detail-card img{width:100%;height:auto;margin:0 0 14px;border-radius:8px}.detail-card #messageDetailBody{color:#555b58;font-size:13px;line-height:1.8}.detail-card a{color:#00a77a}.action-menu{position:absolute;z-index:12;top:calc(44px + env(safe-area-inset-top));right:8px;width:104px;padding:7px 0;border-radius:4px;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.2)}.action-menu::before{position:absolute;top:-5px;right:16px;width:10px;height:10px;background:#fff;content:"";transform:rotate(45deg)}.action-menu button{position:relative;display:block;width:100%;padding:9px 12px;color:#444;font-size:12px;text-align:center}.action-menu i{display:block;height:.5px;margin:2px 12px;background:#e5e7e6}.toast{position:fixed;z-index:20;right:30px;bottom:50px;left:30px;padding:9px 16px;border-radius:999px;background:rgba(0,0,0,.85);color:#fff;font-size:12px;text-align:center;opacity:0;pointer-events:none;transition:opacity .15s}.toast.is-visible{opacity:1}[hidden]{display:none!important}@media(min-width:600px){body{padding:20px}.message-app{height:min(880px,calc(100dvh - 40px));border-radius:30px;box-shadow:0 30px 76px rgba(29,65,55,.2)}}
+.confirm-dialog {
+  position: absolute;
+  z-index: 30;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 0, 0, 0.42);
+}
+
+.confirm-card {
+  width: 82%;
+  max-width: 340px;
+  border-radius: 3px;
+  background: #ffffff;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+}
+
+.confirm-card p {
+  margin: 0;
+  padding: 20px 16px;
+  color: #303332;
+  font-size: 14px;
+}
+
+.confirm-card div {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 0 12px 12px;
+}
+
+.confirm-card button {
+  min-width: 50px;
+  padding: 8px 10px;
+  color: #00a982;
+  font-size: 13px;
+}
+

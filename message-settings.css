@@ -1,0 +1,83 @@
+@font-face{font-family:"Noto Sans APK";src:url("./apk-resources/assets/fonts/NotoSans-Regular.otf") format("opentype");font-weight:400}@font-face{font-family:"Noto Sans APK";src:url("./apk-resources/assets/fonts/NotoSans-Bold.otf") format("opentype");font-weight:700}*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#f2f3f3;color:#333;font-family:"Noto Sans APK","PingFang SC",sans-serif}body{display:grid;min-height:100dvh;place-items:center;overflow:hidden}button{padding:0;border:0;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer}.message-settings-app{position:relative;width:min(100%,430px);height:100dvh;background:#f2f3f3;overflow-y:auto}.settings-toolbar{position:sticky;z-index:3;top:0;display:grid;grid-template-columns:44px 1fr 44px;align-items:center;height:calc(48px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 10px 0;background:#fff;border-bottom:.5px solid #eceeed}.settings-toolbar a{display:grid;width:40px;height:40px;place-items:center;text-decoration:none}.settings-toolbar img{width:20px;height:20px}.settings-toolbar h1{margin:0;font-size:15px;font-weight:500;text-align:center}.settings-card{margin-top:0;background:#fff;border-bottom:.5px solid #e8eae9}.settings-card--time{margin-top:7px}.settings-row{display:flex;width:100%;min-height:48px;align-items:center;padding:0 24px;border-bottom:.5px solid #eceeed}.settings-row span{flex:1;font-size:14px}.settings-row small{color:#8f9592;font-size:11px}.settings-row b{color:#b4bbb8;font-size:18px;font-weight:300}.switch{position:relative;width:37px;height:21px;flex:0 0 37px;border-radius:11px;background:#d5d8d7;transition:background .15s}.switch::after{position:absolute;top:2px;left:2px;width:17px;height:17px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.12);content:"";transition:transform .15s}.switch.is-on{background:#18bfa3}.switch.is-on::after{transform:translateX(16px)}.settings-row--time small{color:#00a982}.settings-toast{position:fixed;z-index:10;right:30px;bottom:50px;left:30px;padding:9px 16px;border-radius:999px;background:rgba(0,0,0,.85);color:#fff;font-size:12px;text-align:center;opacity:0;pointer-events:none;transition:opacity .15s}.settings-toast.is-visible{opacity:1}[hidden]{display:none!important}@media(min-width:600px){body{padding:20px}.message-settings-app{height:min(880px,calc(100dvh - 40px));border-radius:30px;box-shadow:0 30px 76px rgba(29,65,55,.2)}}
+.time-sheet {
+  position: absolute;
+  z-index: 20;
+  inset: 0;
+}
+
+.time-sheet__backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.42);
+}
+
+.time-sheet__panel {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  min-height: 236px;
+  padding-bottom: env(safe-area-inset-bottom);
+  border-radius: 16px 16px 0 0;
+  background: #fff;
+  box-shadow: 0 -12px 36px rgba(0, 0, 0, 0.16);
+}
+
+.time-sheet__panel header {
+  display: flex;
+  min-height: 56px;
+  align-items: center;
+  padding: 0 22px;
+}
+
+.time-sheet__panel header strong {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.time-sheet__panel header button {
+  color: #00a982;
+  font-size: 14px;
+}
+
+.time-sheet__pickers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 18px 0 28px;
+}
+
+.time-sheet__pickers label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.time-sheet__pickers input {
+  width: 92px;
+  height: 42px;
+  border: 0;
+  border-radius: 5px;
+  outline: 0;
+  background: #f2f3f3;
+  color: #333;
+  font: inherit;
+  font-size: 22px;
+  text-align: center;
+}
+
+.time-sheet__hint {
+  color: #9aa09d;
+  font-size: 10px;
+}
+
+.time-sheet__pickers b {
+  margin-bottom: 13px;
+  font-size: 22px;
+  font-weight: 500;
+}
+

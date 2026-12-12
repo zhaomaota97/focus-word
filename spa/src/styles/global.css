@@ -1,0 +1,54 @@
+@font-face{font-family:"Noto Sans APK";src:url("/apk-resources/assets/fonts/NotoSans-Regular.otf") format("opentype");font-weight:400;font-display:swap}@font-face{font-family:"Noto Sans APK";src:url("/apk-resources/assets/fonts/NotoSans-Bold.otf") format("opentype");font-weight:700;font-display:swap}
+:root{font-family:"Noto Sans APK","PingFang SC","Microsoft YaHei",sans-serif;color:#2c2e2e;background:#f2f3f3;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}html,body,#root{min-height:100%;margin:0}body{overflow-x:hidden}a{color:inherit}button,input{font:inherit}button{cursor:pointer}.spa-app{width:min(100%,480px);min-height:100dvh;margin:0 auto;background:#f2f3f3}
+
+
+/* Legacy page styles are scoped through React route hosts; never let their
+   standalone body centering change the SPA viewport contract. */
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+}
+body {
+  display: block !important;
+  place-items: normal !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: #e5ece8 !important;
+}
+#root {
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Route-specific captured CSS must not let descendant margins escape the
+   page host and shift the shared SPA content viewport. */
+.spa-native-page-host {
+  display: flow-root;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.spa-home,
+.spa-bookStore,
+.spa-practice,
+.spa-discover,
+.spa-mine {
+  display: flow-root;
+}
+
+.spa-discover #app {
+  display: flow-root;
+}
+
+.native-back-icon{display:block;width:20px;height:20px;object-fit:contain}
+.native-chevron-icon{display:inline-block;width:7px;height:12px;object-fit:contain;vertical-align:middle}
+.native-close-icon{display:block;width:18px;height:18px;object-fit:contain}
+.native-down-icon{display:inline-block;width:10px;height:10px;object-fit:contain;vertical-align:middle}

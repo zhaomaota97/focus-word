@@ -1,0 +1,11 @@
+﻿/* React SPA legacy-page host only. Captured module styles are imported separately. */
+.spa-writingCorrection{width:100%;min-height:100vh;background:#f5f5f5}
+.spa-writingCorrection .spa-native-page-host{min-height:100vh}
+
+.spa-writingCorrection .kiUxnx:not(.visible){pointer-events:none}
+
+/* Local all-access mode: hide the captured subscription and quota-sales surfaces. */
+.spa-writingCorrection .expire-date,
+.spa-writingCorrection .sell-entry,
+.spa-writingCorrection .sc-jNMdxs.jGNtFi,
+.spa-writingCorrection .sc-clsGLE{display:none!important}

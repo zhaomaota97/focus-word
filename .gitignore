@@ -1,0 +1,66 @@
+# Dependencies and builds
+node_modules/
+spa-dist/
+dist/
+playwright-report/
+test-results/
+__pycache__/
+*.py[cod]
+
+# Local configuration and secrets
+.local/
+.env
+.env.*
+*.pem
+*.key
+*.keystore
+*.jks
+
+# Runtime data restored from the resource package
+local-data/
+apk-resources/
+webview-assets/
+word-table-assets/
+vocab-quiz-assets/
+assets/
+account-assets/
+about-assets/
+home-assets/
+login-assets/
+message-assets/
+phrase-assets/
+pwa/
+shanbay-web/
+audio-cache/
+resources/
+postgres/
+*.dump
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Captures, evidence, logs and temporary files
+runtime-evidence/
+api-captures/
+dev/
+*.log
+*.tmp
+*.temp
+*.bak
+*.har
+*.mitm
+*.apk
+*.idsig
+*.zip
+*.7z
+*.rar
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

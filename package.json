@@ -1,0 +1,40 @@
+{
+  "name": "focus-word",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config spa/vite.config.ts",
+    "spa:typecheck": "tsc -p spa/tsconfig.json --noEmit",
+    "spa:build": "vite build --config spa/vite.config.ts && node tools/sync-spa-public.mjs",
+    "build": "npm run spa:typecheck && npm run spa:build",
+    "serve:local": "python tools/run_local_server.py",
+    "start": "npm run build && npm run serve:local",
+    "postgres:start": "python tools/postgres_cluster.py start",
+    "postgres:stop": "python tools/postgres_cluster.py stop",
+    "postgres:status": "python tools/postgres_cluster.py status",
+    "verify:build": "node tools/verify-build.mjs",
+    "verify:smoke": "node tools/verify-clean-start.mjs",
+    "check": "npm run build && npm run verify:code && npm run verify:build",
+    "verify:resources": "python tools/verify-resources.py",
+    "verify:code": "python tools/verify-code-references.py"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "playwright": "^1.64.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.107.1",
+    "echarts": "^6.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.5",
+    "zustand": "^5.1.0"
+  },
+  "description": "Reverse-engineered Shanbei H5 client with a local PostgreSQL-backed compatibility gateway."
+}

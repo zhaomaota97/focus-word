@@ -1,0 +1,21 @@
+{
+  "name": "\u6247\u8d1d\u5355\u8bcd",
+  "short_name": "\u6247\u8d1d\u5355\u8bcd",
+  "start_url": "/spa/",
+  "scope": "/spa/",
+  "display": "standalone",
+  "background_color": "#f5f5f5",
+  "theme_color": "#c0f3ea",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/pwa/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
