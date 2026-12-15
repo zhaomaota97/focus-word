@@ -10,10 +10,11 @@
 </p>
 
 <p align="center">
-  <img alt="lang" src="https://img.shields.io/badge/TypeScript-5.x-3178c6?logo=typescript&logoColor=white" />
-  <img alt="react" src="https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white" />
-  <img alt="pg" src="https://img.shields.io/badge/PostgreSQL-17-4169e1?logo=postgresql&logoColor=white" />
-  <img alt="eco" src="https://img.shields.io/badge/eco-Focus%20Suite-6f42c1" />
+  <a href="https://github.com/zhaomaota97/focus-word/commits/main"><img alt="last commit" src="https://img.shields.io/github/last-commit/zhaomaota97/focus-word?color=3da639" /></a>
+  <img alt="stack" src="https://img.shields.io/badge/stack-TypeScript-1f3a5f" />
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-3da639" />
+  <a href="https://github.com/zhaomaota97/focus-infra/blob/main/docs/ECOSYSTEM.md"><img alt="ecosystem" src="https://img.shields.io/badge/eco-Focus%20Suite-6f42c1" /></a>
+  <a href="https://github.com/zhaomaota97/focus-word/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/zhaomaota97/focus-word?style=social" /></a>
 </p>
 
 > **本仓库是 [Focus 生态](https://github.com/zhaomaota97/focus-infra/blob/main/docs/ECOSYSTEM.md) 里的实验项目**：
